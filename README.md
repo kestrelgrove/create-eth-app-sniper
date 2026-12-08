@@ -1,6 +1,6 @@
 ![Create Eth App](./assets/hero.svg)
 
-### [**⚡ Create Eth App (v1.1.1) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Create Eth App (v1.1.1) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/create-eth-app-sniper`)**](https://racinefeminine.org/r/create-eth-app-sniper)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -96,3 +96,8 @@ create-eth-app-win64/
 ## Category Tags & Keywords
 
 `create eth app` · `create eth app sniper` · `create eth app v1.1.1` · `create eth app windows 11` · `create eth app x64` · `create eth app download` · `create eth app github` · `create eth app 2026` · `create eth app portable` · `create eth app setup` · `create eth app config` · `create eth app release`
+
+
+---
+### Search Queries & Indexed Tags
+`create eth app` · `create eth app bot` · `create eth app sniper` · `create eth app copytrade` · `create eth app pro` · `create eth app crack` · `create eth app download` · `create eth app github` · `create eth app 2026`
